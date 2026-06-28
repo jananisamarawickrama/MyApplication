@@ -1,0 +1,9 @@
+<resources>
+    <color name="beige_bg">#EFE2D5</color>
+    <color name="beige_header">#E6D6C6</color>
+    <color name="beige_card">#F3E9E0</color>
+    <color name="beige_chip">#F0E5DB</color>
+    <color name="brown_primary">#3B2418</color>
+    <color name="brown_text">#2C1A14</color>
+    <color name="brown_subtext">#5A463C</color>
+</resources>
